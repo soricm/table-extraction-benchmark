@@ -1,0 +1,9 @@
+model:
+  tatr:
+    crop_padding: 50
+  vgt:
+    crop_padding: 100
+  xy:
+    crop_padding: 50
+    xy_padd: 10
+    min_gap: 15

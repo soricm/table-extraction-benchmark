@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "title": "Benchmarking Table Extraction from Heterogeneous Scientific PDF Documents [Code]",
+    "upload_type": "software",
+    "description": "Code used for experiments in the paper Benchmarking Table Extraction from Heterogeneous Scientific PDF Documents.",
+    "creators": [
+      {"name": "Marijan Soric", "affiliation": "DI ENS, ENS, PSL University, CNRS, Inria", "orcid": "0009-0001-6058-8550"}
+    ],
+    "license": "MIT",
+    "version": "v1.0.0",
+    "keywords": ["table extraction", "evaluation", "benchmark", "table detection", "table structure recognition"]
+  }
+}

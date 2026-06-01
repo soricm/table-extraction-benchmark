@@ -1,0 +1,6 @@
+\newcounter{tab}
+\newcommand{\anchor}{%
+    \stepcounter{tab}%
+    \edef\currentlabel{table-\number\value{tab}-0}%
+    \hypertarget{\currentlabel}{\hyperlink{\currentlabel}{\mbox{}}}%
+}
